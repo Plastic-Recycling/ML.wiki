@@ -21,6 +21,7 @@ matplotlib을 사용하여 정확도와 손실에 대한 학습 곡선 그래프
 * ResNet50V2를 기반으로 한 사전 학습 - 전이 학습 모델 구축 (과적합 징후 이슈로 인해 EfficientNet-B0 모델로 변경)
 * ResNet50V2 대신 EfficientNet-B0로 보다 더 경량화된 모델을 이용
 * ResNet50V2 사용(초기 데이터셋 1000장)시 과적합 징후를 보여 보다 가볍고 일반화에 좋은 EfficientNet-B0모델로 변경
+* GPU 인식 문제로 tensorflow --> pytorch 변경, EfficientNet-B3모델로 변경
 
 데이터 로딩 과정에서 예상치 못한 오류로 중단되는 오류로 인해 배치크기를 64에서 32로 줄여 메모리 사용량 절감
 problematic_files 집합을 추가하여 문제가 있는 파일들을 추적
@@ -42,6 +43,7 @@ class_weight로 클래스 불균형 해소 모델 구축
 * ResNet50V2를 기반으로 한 사전 학습 - 전이 학습 모델 구축 (과적합 징후 이슈로 인해 EfficientNet-B0 모델로 변경)
 * ResNet50V2 대신 EfficientNet-B0로 보다 더 경량화된 모델을 이용
 * ResNet50V2 사용(초기 데이터셋 1000장)시 과적합 징후를 보여 보다 가볍고 일반화에 좋은 EfficientNet-B0모델로 변경
+* GPU 인식 문제로 tensorflow --> pytorch 변경, EfficientNet-B3모델로 변경
 
 데이터 로딩 과정에서 예상치 못한 오류로 중단되는 오류로 인해 배치크기를 64에서 32로 줄여 메모리 사용량 절감
 problematic_files 집합을 추가하여 문제가 있는 파일들을 추적
